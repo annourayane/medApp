@@ -1,0 +1,9 @@
+Pour Le compte medecin : 
+Un dashboard : 
+qui a ajouter un rendez vous 
+voir la liste des rendez vous 
+Pour le patient : 
+voir les rendez vous et faire des recherche selon spécialité selon date selon nom de médecin 
+prendre un rendez 
+annuler un rendez vous 
+voir la liste des rendez vous prises 

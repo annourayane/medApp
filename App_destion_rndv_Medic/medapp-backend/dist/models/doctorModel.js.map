@@ -1,0 +1,1 @@
+{"version":3,"file":"doctorModel.js","sourceRoot":"","sources":["../../src/models/doctorModel.ts"],"names":[],"mappings":";;;;;;;;;;;AAEA,oCAOC;AATD,uCAAsC;AAEtC,SAAsB,YAAY,CAAC,MAAe,EAAE,SAAkB;;QAClE,MAAM,EAAE,GAAG,MAAM,IAAA,WAAM,GAAE,CAAC;QAC1B,MAAM,EAAE,CAAC,GAAG,CACZ;mBACe,EACf,CAAC,MAAM,EAAE,SAAS,CAAC,CAClB,CAAC;IACN,CAAC;CAAA"}

@@ -1,0 +1,89 @@
+Lien postman : 
+https://identity.getpostman.com/accounts?intent=switch-account&target_team=web&continue=https%3A%2F%2Fgo.postman.co%2F&authFlowId=28557eee-21ad-41e2-b29d-c308c34675e0
+
+
+Medecin : =======================
+1) creer un medecin  *********
+POST
+http://localhost:5000/api/auth/register
+Body (JSON)
+{
+  "name": "Dr House",
+  "email": "house@mail.com",
+  "password": "123456",
+  "role": "doctor",
+  "specialty": "Cardiologie"
+}
+2) login : *************
+POST
+http://localhost:5000/api/auth/login
+{
+  "email": "house@mail.com",
+  "password": "123456"
+}
+3) creer rendez vous ********************
+POST
+http://localhost:5000/api/appointments/create
+Body
+{
+  "user_id": 1,
+  "date": "2026-04-01",
+  "time": "10:00"
+}
+4) voir liste de rendez vous : ******************
+Voir ses rendez-vous
+GET
+http://localhost:5000/api/appointments/1
+
+5) Modifier un rendez-vous *********************
+PUT
+http://localhost:5000/api/appointments/1
+Body
+{
+  "date": "2026-04-02",
+  "time": "11:00"
+}
+6) Supprimer un rendez-vous ********************
+DELETE
+http://localhost:5000/api/appointments/1
+
+
+Patient : ========================================
+1) Créer un patient : *******************
+POST
+http://localhost:5000/api/auth/register
+{
+  "name": "John Doe",
+  "email": "john@mail.com",
+  "password": "123456",
+  "role": "patient"
+}
+2) Login patient
+POST
+http://localhost:5000/api/auth/login
+{
+  "email": "john@mail.com",
+  "password": "123456"
+}
+2) Voir les rendez-vous disponibles : ***********************
+GET
+http://localhost:5000/api/appointments/available
+Avec filtres (optionnel)
+http://localhost:5000/api/appointments/available?date=2026-04-01
+http://localhost:5000/api/appointments/available?specialty=Cardiologie
+http://localhost:5000/api/appointments/available?doctor=House
+
+3) Réserver un rendez-vous **************
+POST
+http://localhost:5000/api/appointments/1/book
+Body
+{
+  "patient_id": 2
+}
+4) Voir ses rendez-vous *******************
+GET
+http://localhost:5000/api/appointments/patient/2
+
+5) Annuler un rendez-vous
+PUT
+http://localhost:5000/api/appointments/1/cancel
